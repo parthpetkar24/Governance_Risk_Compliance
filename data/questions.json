@@ -1,0 +1,4580 @@
+[
+  {
+    "id": "C01",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Legal name, registered address, and every country where you have offices, plants, data centres or staff?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.31"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C02",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Describe the scope: business units, locations, systems, products and services in scope, and anything deliberately excluded.",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations). Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C03",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How many people work in the organization, including contractors? (1-10, 11-50, 51-250, 251-1000, over 1000)",
+    "type": "single",
+    "options": [
+      "1-10",
+      "11-50",
+      "51-250",
+      "251-1000",
+      "over 1000"
+    ],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Reference governance document or configuration record.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.2",
+        "A.6.3"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C04",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is there an information security policy approved by top management and communicated to staff?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.1",
+        "A.5.4",
+        "A.5.37"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "C05",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Who is responsible for information security? (dedicated CISO or security manager, part-time role, outsourced, nobody)",
+    "type": "single",
+    "options": [
+      "dedicated CISO or security manager",
+      "part-time role",
+      "outsourced",
+      "nobody"
+    ],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Reference governance document or configuration record.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.2",
+        "A.5.3"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C06",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do you run a documented risk assessment? State the method, how often, and who approves risk treatment.",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations). Related management clauses: Clause 6.1.2.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": [
+        "Clause 6.1.2"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C07",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do you keep an inventory of information assets, systems and applications, each with a named owner?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.9",
+        "A.5.10",
+        "A.5.11"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C08",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is information classified and labelled by sensitivity, with handling rules for each class?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.13",
+        "A.5.14"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C09",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How are accounts created, reviewed and removed? (automated through an identity provider, manual process, ad hoc)",
+    "type": "single",
+    "options": [
+      "automated through an identity provider",
+      "manual process",
+      "ad hoc"
+    ],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Reference governance document or configuration record.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.15",
+        "A.5.16",
+        "A.5.18"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C10",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is multi-factor authentication enforced for remote access, administrators, email and cloud services? (all, some, none)",
+    "type": "single",
+    "options": [
+      "all",
+      "some",
+      "none"
+    ],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Reference governance document or configuration record.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.17",
+        "A.8.5"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C11",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is privileged access restricted, approved and logged?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.2",
+        "A.8.3",
+        "A.8.18"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": []
+  },
+  {
+    "id": "C12",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do you run background verification on employees and contractors before they get access?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.6.1",
+        "A.6.2"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C13",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How often is security awareness training given, to whom, and is there phishing simulation?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.6.3",
+        "A.6.4"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C14",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do staff work remotely or from personal devices? What controls apply?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.6.7",
+        "A.7.9",
+        "A.8.1"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C15",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Describe physical protection of offices and server rooms: access control, visitor handling, CCTV, clear desk.",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.7.1",
+        "A.7.2",
+        "A.7.3",
+        "A.7.4",
+        "A.7.7"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C16",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Where do your systems run? (on premises, colocation, public cloud, SaaS only)",
+    "type": "multi",
+    "options": [
+      "on premises",
+      "colocation",
+      "public cloud",
+      "SaaS only"
+    ],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.23",
+        "A.7.5",
+        "A.7.11",
+        "A.8.14"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C17",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How are endpoints protected and patched, and how often do you scan for vulnerabilities?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.1",
+        "A.8.7",
+        "A.8.8",
+        "A.8.9"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C18",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Are backups taken, kept offsite and restore-tested? State the frequency and the date of the last test.",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.13",
+        "A.5.30"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "C19",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do you have business continuity and disaster recovery plans with defined recovery time and recovery point objectives, tested in the last 12 months?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.29",
+        "A.5.30",
+        "A.8.14"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C20",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Are logs collected centrally and monitored? (SIEM, retention period, time synchronisation)",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.15",
+        "A.8.16",
+        "A.8.17"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_CERTIN"
+    ]
+  },
+  {
+    "id": "C21",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is there an incident response plan with a reporting channel? What incidents occurred in the last 24 months?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.24",
+        "A.5.25",
+        "A.5.26",
+        "A.5.27",
+        "A.5.28",
+        "A.6.8"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_CERTIN"
+    ]
+  },
+  {
+    "id": "C22",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How is the network protected? (firewalls, segmentation, VPN, web filtering)",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.20",
+        "A.8.21",
+        "A.8.22",
+        "A.8.23"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C23",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is data encrypted at rest and in transit, and how are keys managed?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.24"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "C24",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How do you assess and manage suppliers: inventory, due diligence, security clauses in contracts, periodic review?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.5.20",
+        "A.5.21",
+        "A.5.22"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C25",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do you develop software or build and configure systems in-house?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.8",
+        "A.8.25",
+        "A.8.26",
+        "A.8.27",
+        "A.8.28",
+        "A.8.29",
+        "A.8.30"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C26",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do you keep a register of legal, regulatory and customer contractual security requirements?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.32",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C27",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is there an internal audit programme and a periodic management review of security?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.35",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "C28",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How is data deleted, and how are storage media and devices securely disposed of or reused?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.7.10",
+        "A.7.14",
+        "A.8.10"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "EU_GDPR"
+    ]
+  },
+  {
+    "id": "C29",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Is there a formal change management process, with separate development, test and production environments?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.19",
+        "A.8.31",
+        "A.8.32"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C30",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Which certifications or audits do you hold or plan? (SOC 2, ISO 27001, PCI DSS, HIPAA, other) Any open findings?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.35",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "C31",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Are there rules on acceptable use of assets, return of assets at exit and documented operating procedures?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.10",
+        "A.5.11",
+        "A.5.37",
+        "A.6.5"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C32",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Do you use threat intelligence and keep contact with authorities and security communities?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.5",
+        "A.5.6",
+        "A.5.7"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C33",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "How are equipment siting, power/utility redundancy, and network cabling protected against physical damage or interception in server rooms and offices?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.7.8",
+        "A.7.11",
+        "A.7.12",
+        "A.7.13"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "C34",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "During internal or external audit testing on operational systems, how are audit tests planned, scoped and agreed to prevent disruption?",
+    "type": "text",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.8.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "C35",
+    "module": "Core",
+    "moduleCode": "C",
+    "moduleTitle": "Core (all organizations)",
+    "sector": null,
+    "text": "Are employees, contractors and suppliers bound by signed confidentiality or non-disclosure agreements, and are those agreements reviewed periodically?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module C: Core (all organizations).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.6.6"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI01",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Which describes your role? (we develop AI systems, we provide AI to others, we deploy third-party AI in our operations, staff use AI tools internally, none)",
+    "type": "multi",
+    "options": [
+      "we develop AI systems",
+      "we provide AI to others",
+      "we deploy third-party AI in our operations",
+      "staff use AI tools internally",
+      "none"
+    ],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.3.2",
+        "A.10.2"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "AI02",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "List every AI system in use or development with its purpose, owner, vendor and status.",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.4.2",
+        "A.4.4",
+        "A.6.2.2"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI03",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Is there an approved AI policy, aligned with your security, privacy and ethics policies and reviewed on a schedule?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.2.2",
+        "A.2.3",
+        "A.2.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "AI04",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Who is accountable for AI governance? Is there a committee or a channel where staff can raise concerns about AI?",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.3.2",
+        "A.3.3"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI05",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Do you assess the impact of each AI system on individuals, groups and society before deployment, and document the result?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.2",
+        "A.5.3",
+        "A.5.4",
+        "A.5.5"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "AI06",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Do any AI systems make or support decisions about people (hiring, credit, health, education, safety, access to services)?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.6.1.2",
+        "A.9.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI07",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "What data is used to train, tune or prompt your systems? State sources, licensing, personal or sensitive content and provenance records.",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.4.3",
+        "A.7.2",
+        "A.7.3",
+        "A.7.5"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI08",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "What checks cover data quality, bias and preparation before data is used?",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.7.4",
+        "A.7.6"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI09",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Describe the model lifecycle: requirements, design documentation, verification and validation, release approval.",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.6.1.3",
+        "A.6.2.2",
+        "A.6.2.3",
+        "A.6.2.4",
+        "A.6.2.5"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI10",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "How are deployed systems monitored for drift, performance and harm, and are event logs retained?",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.6.2.6",
+        "A.6.2.8"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_CERTIN"
+    ]
+  },
+  {
+    "id": "AI11",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Is technical documentation kept, and do users receive information on capabilities, limits and how to interpret outputs?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.6.2.7",
+        "A.8.2",
+        "A.8.5"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI12",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Which third-party models, APIs or datasets do you rely on? How are they assessed, and who is responsible for what under the contract?",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.4.4",
+        "A.10.2",
+        "A.10.3",
+        "A.10.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "AI13",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Is there a process to report AI incidents or concerns to customers, regulators and other interested parties?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.8.3",
+        "A.8.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_CERTIN"
+    ]
+  },
+  {
+    "id": "AI14",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Do staff have rules on acceptable use of generative AI tools, including what data may be entered?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.9.2",
+        "A.9.3",
+        "A.9.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI15",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Is human oversight defined for AI-assisted decisions, and are AI staff trained and competent?",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.4.6",
+        "A.9.2"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI16",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "What computing, tooling and system resources do AI systems use, and are they documented?",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.4.4",
+        "A.4.5"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AI17",
+    "module": "AI governance",
+    "moduleCode": "AI",
+    "moduleTitle": "AI governance (ISO/IEC 42001)",
+    "sector": null,
+    "text": "Are objectives set for responsible development and use of AI, such as fairness, transparency, safety and privacy?",
+    "type": "text",
+    "options": [],
+    "help": "Module AI: AI governance (ISO/IEC 42001).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.6.1.2",
+        "A.9.3"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "P01",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Which countries are your customers, employees and data subjects in?",
+    "type": "multi",
+    "options": [
+      "India",
+      "European Union (EEA)",
+      "United Kingdom",
+      "Singapore",
+      "United Arab Emirates",
+      "United States",
+      "Other"
+    ],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P02",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Do you process digital personal data of individuals in India?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P03",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Which categories of personal data do you handle? (identity, contact, financial, health, biometric, location, children, employee, other)",
+    "type": "multi",
+    "options": [
+      "identity",
+      "contact",
+      "financial",
+      "health",
+      "biometric",
+      "location",
+      "children",
+      "employee",
+      "other"
+    ],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.34",
+        "A.8.11"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P04",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Do you decide why and how data is processed, act as a processor for others, or both? Which processors do you appoint?",
+    "type": "single",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Reference governance document or configuration record.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.5.20",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P05",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "How do you give notice and obtain consent? (languages, consent records, how withdrawal works)",
+    "type": "text",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P06",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Do you process data of children under 18? How is parental consent verified?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P07",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "How do you handle requests to access, correct or erase data, and complaints? Is a grievance contact published, and what are your response times?",
+    "type": "text",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P08",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Is there a retention schedule, and is data erased when its purpose ends?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.33",
+        "A.8.10"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P09",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "What is your breach response process, including notice to the regulator, to affected individuals and to CERT-In?",
+    "type": "text",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.5",
+        "A.5.24",
+        "A.5.25",
+        "A.5.26",
+        "A.5.31"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_CERTIN",
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P10",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "What is the volume and sensitivity of personal data held? Do you have a data protection officer, impact assessments and independent audits?",
+    "type": "text",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.5.35"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P11",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Where is personal data stored or accessed from? Are there transfers outside India or to other restricted regions?",
+    "type": "text",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.14",
+        "A.5.23",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P12",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Which sector regulators apply? (RBI, SEBI, IRDAI, health authorities, telecom, energy, other)",
+    "type": "multi",
+    "options": [
+      "RBI",
+      "SEBI",
+      "IRDAI",
+      "health authorities",
+      "telecom",
+      "energy",
+      "other"
+    ],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP",
+      "IN_FIN"
+    ]
+  },
+  {
+    "id": "P13",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Do you have an establishment in, or offer goods or services to people in, the EU, UK or other regulated regions?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "EU_GDPR",
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P14",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "Do you maintain records of processing activities or a data map?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": null,
+    "maps": {
+      "iso27001": [
+        "A.5.9",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "EU_GDPR",
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "P15",
+    "module": "Privacy and regulation",
+    "moduleCode": "P",
+    "moduleTitle": "Privacy and regulation (India first, other countries by selection)",
+    "sector": null,
+    "text": "If AI systems process personal data, are the legal basis and transparency for that use documented? (show if AI module is on)",
+    "type": "yesno",
+    "options": [],
+    "help": "Module P: Privacy and regulation (India first, other countries by selection).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "aiModuleActive": true
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34"
+      ],
+      "iso42001": [
+        "A.7.2",
+        "A.8.5"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "MFG01",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "List plants and sites, and the type of production (discrete, process, batch, contract manufacturing).",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.1"
+      ],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG02",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Do you operate industrial control systems (SCADA, PLC, DCS)? Name the vendors.",
+    "type": "yesno",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.9",
+        "A.8.20"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": []
+  },
+  {
+    "id": "MFG03",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Is the plant network separated from the office network? Do vendors have remote access to machines, and how is it controlled?",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.8.5",
+        "A.8.22"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG04",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Are plant assets inventoried? How are patching and unsupported legacy machines handled?",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.9",
+        "A.8.8",
+        "A.8.9",
+        "A.8.19"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG05",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Do you hold customer designs, drawings, formulas or tooling data? How are they protected and shared with suppliers?",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.14",
+        "A.5.32",
+        "A.8.3",
+        "A.8.12"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG06",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Do you ship connected products or firmware? How are updates and vulnerabilities handled?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.25",
+        "A.8.28",
+        "A.8.29"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG07",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "What security requirements do you set for tier-1 suppliers, and do they connect through EDI or portals?",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.5.20",
+        "A.5.21",
+        "A.5.22"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG08",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "How long can production stop before major loss? Which fallback procedures exist for the plant?",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.29",
+        "A.5.30",
+        "A.7.11"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG09",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "How is the shop floor protected: controlled zones, contractor access, USB and portable media?",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.2",
+        "A.7.6",
+        "A.7.10",
+        "A.8.1"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "MFG10",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Which customer or industry audits apply? (IEC 62443, TISAX, customer supplier audits)",
+    "type": "text",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "MFG11",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Do you use biometric attendance or collect personal data of contract labour?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.6.1"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "MFG12",
+    "module": "Sector",
+    "moduleCode": "MFG",
+    "moduleTitle": "Manufacturing",
+    "sector": "MFG",
+    "text": "Is AI used in production, quality inspection or predictive maintenance?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module MFG: Manufacturing.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "MFG"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.6.2.4",
+        "A.6.2.6"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR01",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Which activities apply? (crop, dairy, poultry, input supply, food processing, agritech platform, cooperative or FPO)",
+    "type": "multi",
+    "options": [
+      "crop",
+      "dairy",
+      "poultry",
+      "input supply",
+      "food processing",
+      "agritech platform",
+      "cooperative",
+      "FPO"
+    ],
+    "help": "Module AGR: Agriculture and agritech. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR02",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "What farmer or beneficiary data do you hold? (identity, land records, bank details, location, crop data) How many records?",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.34",
+        "A.8.11"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR03",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Do you use sensors, drones, irrigation controllers or machinery telematics? How are devices managed and updated?",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.9",
+        "A.8.1",
+        "A.8.9",
+        "A.8.20"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR04",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Which satellite, weather or market data providers and APIs do you rely on?",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.5.21"
+      ],
+      "iso42001": [
+        "A.7.3"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR05",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Do field staff use mobile devices offline in low-connectivity areas? What happens if a device is lost?",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.11",
+        "A.7.9",
+        "A.8.1",
+        "A.8.24"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR06",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Do you handle payments, subsidy transfers, credit or insurance claims for farmers?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.34",
+        "A.8.24"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR07",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "How do you keep traceability and food-safety records intact? (FSSAI, export, organic certification)",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.33",
+        "A.8.15"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR08",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Do you run cold chains or warehouses with monitoring? How do you cope with seasonal peaks?",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.30",
+        "A.7.11",
+        "A.8.6"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR09",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Which cooperatives, aggregators or partners can access your data, and under what agreements?",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.14",
+        "A.5.19",
+        "A.5.20",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "AGR10",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Do agents or staff fill forms on behalf of farmers? How is consent given in local languages and low-literacy settings?",
+    "type": "text",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.6.3"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "AGR11",
+    "module": "Sector",
+    "moduleCode": "AGR",
+    "moduleTitle": "Agriculture and agritech",
+    "sector": "AGR",
+    "text": "Is AI used for crop advisory, yield or price prediction, pest detection or credit scoring?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module AGR: Agriculture and agritech.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "AGR"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.7.4",
+        "A.8.2"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "HLT01",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Facility type? (hospital, clinic, diagnostics, pharma, telemedicine, health-tech, insurer or TPA)",
+    "type": "multi",
+    "options": [
+      "hospital",
+      "clinic",
+      "diagnostics",
+      "pharma",
+      "telemedicine",
+      "health-tech",
+      "insurer",
+      "TPA"
+    ],
+    "help": "Module HLT: Healthcare and life sciences. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_HLT"
+    ]
+  },
+  {
+    "id": "HLT02",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Which clinical systems do you run? (EHR or EMR, imaging, lab) Who are the vendors?",
+    "type": "text",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.9",
+        "A.5.19",
+        "A.8.13"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_HLT"
+    ]
+  },
+  {
+    "id": "HLT03",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Which health data categories do you hold, including genetic, mental health or reproductive data? Who may access them?",
+    "type": "text",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.34",
+        "A.8.3"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_HLT"
+    ]
+  },
+  {
+    "id": "HLT04",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Are medical devices connected to the network? How are they patched and isolated?",
+    "type": "text",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.1",
+        "A.8.8",
+        "A.8.22"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": []
+  },
+  {
+    "id": "HLT05",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Is there emergency (break-glass) access, and are record views audited?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.15",
+        "A.5.18",
+        "A.8.15"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "HLT06",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Do you offer telemedicine, patient apps or e-pharmacy?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.8.24",
+        "A.8.26"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_HLT"
+    ]
+  },
+  {
+    "id": "HLT07",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "With whom do you share patient data? (insurers, labs, government health platforms)",
+    "type": "text",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.14",
+        "A.5.31",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "HLT08",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Do you run research or clinical trials? How is data de-identified?",
+    "type": "text",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.8.11",
+        "A.8.33"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_HLT"
+    ]
+  },
+  {
+    "id": "HLT09",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "What are the downtime procedures for critical care, and is backup power tested?",
+    "type": "text",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.30",
+        "A.7.11"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "HLT10",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Which healthcare rules apply? (clinical establishment rules, NABH, telemedicine guidelines, HIPAA for US clients)",
+    "type": "text",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_HLT"
+    ]
+  },
+  {
+    "id": "HLT11",
+    "module": "Sector",
+    "moduleCode": "HLT",
+    "moduleTitle": "Healthcare and life sciences",
+    "sector": "HLT",
+    "text": "Is AI used for diagnostic support, triage or imaging analysis?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module HLT: Healthcare and life sciences.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "HLT"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.6.2.4",
+        "A.8.2",
+        "A.9.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "FIN01",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "Licence or activity? (bank, NBFC, payment aggregator, broker, insurer, lending app, wealth platform)",
+    "type": "multi",
+    "options": [
+      "bank",
+      "NBFC",
+      "payment aggregator",
+      "broker",
+      "insurer",
+      "lending app",
+      "wealth platform"
+    ],
+    "help": "Module FIN: Banking, financial services and fintech. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "FIN02",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "Which regulator mandates apply? (RBI, SEBI, IRDAI, PCI DSS) What is the audit status?",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_FIN"
+    ]
+  },
+  {
+    "id": "FIN03",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "Is cardholder or payment data in scope? Is tokenisation used?",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.8.12",
+        "A.8.24"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_FIN"
+    ]
+  },
+  {
+    "id": "FIN04",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "How are transactions monitored for fraud, and how is log integrity assured?",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.15",
+        "A.8.16"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "FIN05",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "How do you run customer onboarding and eKYC, and where is KYC data stored?",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_FIN"
+    ]
+  },
+  {
+    "id": "FIN06",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "Which payment gateways, credit bureaus, cloud and outsourced providers do you depend on? Do you keep an outsourcing register?",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.5.21",
+        "A.5.22",
+        "A.5.23"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "FIN07",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "How is privileged access to core systems controlled? (maker-checker, segregation of duties)",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.3",
+        "A.5.18",
+        "A.8.2"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": []
+  },
+  {
+    "id": "FIN08",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "What are your recovery objectives, DR drill results and concentration risks on providers?",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.29",
+        "A.5.30",
+        "A.8.14"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "FIN09",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "Which secure development practices apply? (application penetration tests, mobile app protection, bug bounty)",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.25",
+        "A.8.26",
+        "A.8.28",
+        "A.8.29"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "FIN10",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "What are your incident reporting duties and timelines to regulators and CERT-In?",
+    "type": "text",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.5",
+        "A.5.24",
+        "A.5.26"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_CERTIN"
+    ]
+  },
+  {
+    "id": "FIN11",
+    "module": "Sector",
+    "moduleCode": "FIN",
+    "moduleTitle": "Banking, financial services and fintech",
+    "sector": "FIN",
+    "text": "Are models used for credit scoring, underwriting or advice? How are fairness and explainability checked?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module FIN: Banking, financial services and fintech.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "FIN"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.6.2.4",
+        "A.7.4",
+        "A.8.2"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS01",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "Service model? (SaaS, IT services, managed services, consulting) Is the platform multi-tenant?",
+    "type": "single",
+    "options": [
+      "SaaS",
+      "IT services",
+      "managed services",
+      "consulting"
+    ],
+    "help": "Module SAAS: IT services and software (SaaS). Related management clauses: Clause 4.3.",
+    "evidenceHint": "Reference governance document or configuration record.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.22"
+      ],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS02",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "Which cloud providers and regions host the service? How is shared responsibility documented?",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.23"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS03",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "How is customer data separated between tenants, and do you promise data residency?",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.8.3",
+        "A.8.22"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS04",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "Which secure development practices apply? (code review, SAST, DAST, dependency scanning, secrets management, protected branches)",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.4",
+        "A.8.25",
+        "A.8.28",
+        "A.8.29"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS05",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "Are development, test and production separated? What data is used for testing?",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.31",
+        "A.8.33"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS06",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "How do engineers get production access? (just-in-time, break-glass, review)",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.18",
+        "A.8.2"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS07",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "How is the CI/CD pipeline secured, including infrastructure as code and container scanning?",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.9",
+        "A.8.19",
+        "A.8.32"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS08",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "Which customer commitments exist? (SLAs, security addenda, data processing agreements, shared pen test or SOC 2 reports)",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.20",
+        "A.5.31",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS09",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "Do you deliver from offshore centres or on client-issued devices and networks?",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.6.7",
+        "A.7.9"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS10",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "How do you communicate incidents to customers? (status page, breach notice timelines)",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.26"
+      ],
+      "iso42001": [
+        "A.8.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": [
+      "IN_CERTIN",
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "SAAS11",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "Do you use generative AI in the product or in developer tooling? What data goes to model providers?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.7.3",
+        "A.9.2",
+        "A.10.3"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "SAAS12",
+    "module": "Sector",
+    "moduleCode": "SAAS",
+    "moduleTitle": "IT services and software (SaaS)",
+    "sector": "SAAS",
+    "text": "How do you manage open-source licence compliance?",
+    "type": "text",
+    "options": [],
+    "help": "Module SAAS: IT services and software (SaaS).",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "SAAS"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.32"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "EDU01",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "Institution type? (school, college or university, coaching, edtech) Are learners under 18?",
+    "type": "single",
+    "options": [
+      "school",
+      "college or university",
+      "coaching",
+      "edtech"
+    ],
+    "help": "Module EDU: Education and training. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Reference governance document or configuration record.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "EDU02",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "Which student information, learning management and exam platforms do you use, and who are the vendors?",
+    "type": "text",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.9",
+        "A.5.19"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "EDU03",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "Which student data do you hold? (grades, attendance, health, biometrics, CCTV footage)",
+    "type": "multi",
+    "options": [
+      "grades",
+      "attendance",
+      "health",
+      "biometrics",
+      "CCTV footage"
+    ],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": []
+  },
+  {
+    "id": "EDU04",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "How are parental consent and age verification handled for learners under 18?",
+    "type": "text",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "EDU05",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "How are exam integrity, question-paper confidentiality and online proctoring protected?",
+    "type": "text",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.7.2",
+        "A.8.3",
+        "A.8.16"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "EDU06",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "How are campus networks, guest Wi-Fi, labs and personal devices separated and secured?",
+    "type": "text",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.2",
+        "A.8.1",
+        "A.8.20",
+        "A.8.22"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "EDU07",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "Do you hold research data or IP under grant or partner conditions? How is it protected and shared?",
+    "type": "text",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.14",
+        "A.5.32",
+        "A.8.12"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "EDU08",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "How are accounts managed when staff and students join, change role or leave?",
+    "type": "text",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.16",
+        "A.5.18",
+        "A.6.5"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "EDU09",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "How are admissions, alumni and marketing data collected, and is consent recorded?",
+    "type": "text",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "EDU10",
+    "module": "Sector",
+    "moduleCode": "EDU",
+    "moduleTitle": "Education and training",
+    "sector": "EDU",
+    "text": "Is AI used for plagiarism detection, adaptive learning, chatbots or admissions scoring?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module EDU: Education and training.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "EDU"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.8.2",
+        "A.9.2"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET01",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "Which channels do you run? (stores, own website or app, marketplace, quick commerce) Which point-of-sale systems?",
+    "type": "multi",
+    "options": [
+      "stores",
+      "own website or app",
+      "marketplace",
+      "quick commerce"
+    ],
+    "help": "Module RET: Retail and e-commerce. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.9"
+      ],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET02",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "How are card, UPI and other payments handled? Is PCI DSS in scope? Who are the gateways?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.5.31",
+        "A.8.24"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET03",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "What customer profile, loyalty, purchase and location data do you hold, and how is marketing consent recorded?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "RET04",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "How do you handle sale-season peaks, bot attacks and denial of service?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.30",
+        "A.8.6",
+        "A.8.20"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET05",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "How are store devices, POS terminals, store networks and CCTV patched and protected?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.4",
+        "A.8.1",
+        "A.8.8"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET06",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "Which sellers, delivery partners or franchisees access your systems or data?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.15",
+        "A.5.19"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET07",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "Which third-party scripts, trackers and analytics run on your website or app?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.21",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": []
+  },
+  {
+    "id": "RET08",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "How do customer support staff access customer data, and are calls recorded?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.8.3"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET09",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "Which ERP, inventory and warehouse systems exchange data, and how is the exchange secured?",
+    "type": "text",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.9",
+        "A.5.14"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "RET10",
+    "module": "Sector",
+    "moduleCode": "RET",
+    "moduleTitle": "Retail and e-commerce",
+    "sector": "RET",
+    "text": "Is AI used for recommendations, dynamic pricing or customer chatbots?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module RET: Retail and e-commerce.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "RET"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.6.2.6",
+        "A.8.2"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG01",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "Which modes do you run? (road, rail, air, sea, warehousing, courier) What is the fleet size?",
+    "type": "multi",
+    "options": [
+      "road",
+      "rail",
+      "air",
+      "sea",
+      "warehousing",
+      "courier"
+    ],
+    "help": "Module LOG: Logistics and transport. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG02",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "Which transport and warehouse management systems, fleet telematics, GPS trackers and driver apps are used?",
+    "type": "text",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.9",
+        "A.8.1",
+        "A.8.15"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG03",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "What shipment and consignee personal data do you hold, including proof-of-delivery images?",
+    "type": "text",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  },
+  {
+    "id": "LOG04",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "How are warehouses protected: access control, CCTV, handheld scanners, RFID?",
+    "type": "text",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.2",
+        "A.7.4",
+        "A.8.1"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG05",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "Do subcontracted carriers, drivers or gig workers access your systems? How are they vetted?",
+    "type": "text",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.15",
+        "A.5.19",
+        "A.6.1"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG06",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "Which customs, port or government portals and e-documents do you integrate with?",
+    "type": "text",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.14",
+        "A.5.31"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG07",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "What is the fallback if tracking or booking systems go down?",
+    "type": "text",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.29",
+        "A.5.30"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG08",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "How are cargo tampering and theft detected? (IoT seals, tracking integrity)",
+    "type": "text",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.9",
+        "A.8.16"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG09",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "Do you use in-vehicle cameras or driver monitoring? How is employee privacy handled?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.34",
+        "A.6.2"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "LOG10",
+    "module": "Sector",
+    "moduleCode": "LOG",
+    "moduleTitle": "Logistics and transport",
+    "sector": "LOG",
+    "text": "Is AI used for route optimisation, demand forecasting or driver behaviour analytics?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module LOG: Logistics and transport.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "LOG"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.6.2.6",
+        "A.9.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR01",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "Which activity applies? (generation, transmission, distribution, oil and gas, renewables) Is any asset designated as critical infrastructure?",
+    "type": "multi",
+    "options": [
+      "generation",
+      "transmission",
+      "distribution",
+      "oil and gas",
+      "renewables"
+    ],
+    "help": "Module ENR: Energy and utilities. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31"
+      ],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR02",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "Which OT, SCADA and smart-meter systems exist? How are they segmented and accessed remotely?",
+    "type": "text",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.8.20",
+        "A.8.22"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "High",
+    "regRefs": []
+  },
+  {
+    "id": "ENR03",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "How do safety systems and fail-safe design interact with security controls?",
+    "type": "text",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.29",
+        "A.8.9"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR04",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "What consumer data do smart meters and billing systems hold?",
+    "type": "text",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR05",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "Which regulators and mandatory reporting duties apply? (sector regulator, national critical infrastructure agencies, CERT-In)",
+    "type": "text",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.5",
+        "A.5.26",
+        "A.5.31"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_CERTIN"
+    ]
+  },
+  {
+    "id": "ENR06",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "How are remote or unmanned sites protected and monitored?",
+    "type": "text",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.7.1",
+        "A.7.4",
+        "A.7.9"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR07",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "How is vendor and OEM maintenance access controlled, and how are long-lived legacy assets patched or isolated?",
+    "type": "text",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.5.22",
+        "A.8.8"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR08",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "What are the black-start and disaster recovery arrangements, and how are control rooms and data centres powered?",
+    "type": "text",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.30",
+        "A.7.11"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR09",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "Do you take part in threat-intelligence sharing and run exercises?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.6",
+        "A.5.7"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "ENR10",
+    "module": "Sector",
+    "moduleCode": "ENR",
+    "moduleTitle": "Energy and utilities",
+    "sector": "ENR",
+    "text": "Is AI used for load forecasting, predictive maintenance or anomaly detection?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module ENR: Energy and utilities.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "ENR"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.5",
+        "A.6.2.4",
+        "A.6.2.6"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV01",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "Which level are you? (central, state, local body, public-sector unit, agency) Which citizen-facing services do you run?",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector. Related management clauses: Clause 4.3.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [],
+      "clauses": [
+        "Clause 4.3"
+      ]
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV02",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "Which government mandates apply? (hosting and cloud empanelment rules, CERT-In empanelled audits, web guidelines, security policies)",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.36"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Medium",
+    "regRefs": [
+      "IN_CERTIN"
+    ]
+  },
+  {
+    "id": "GOV03",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "What citizen data do you hold, and which national ID, document-locker or payment integrations are used? Which legal exemptions do you rely on? (review with counsel)",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.31",
+        "A.5.34"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV04",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "How are files classified, and how do you handle records retention and information requests?",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.12",
+        "A.5.33"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV05",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "Which legacy systems and system integrators exist, and what access do integrators hold?",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.19",
+        "A.8.8"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV06",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "Where is infrastructure hosted? (own data centre, shared government data centre, empanelled cloud)",
+    "type": "multi",
+    "options": [
+      "own data centre",
+      "shared government data centre",
+      "empanelled cloud"
+    ],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide system list, architecture diagram, or register.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.23",
+        "A.7.11"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV07",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "How are insider risk, staff transfers and contractual staff access managed?",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.18",
+        "A.6.1",
+        "A.6.5"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV08",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "How are public portals protected against outages, denial of service and defacement?",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.8.6",
+        "A.8.16",
+        "A.8.20"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV09",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "Which continuity plans cover emergencies and disasters?",
+    "type": "text",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Provide policy, register, audit report, or ticket ID.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [
+        "A.5.29",
+        "A.5.30"
+      ],
+      "iso42001": [],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": []
+  },
+  {
+    "id": "GOV10",
+    "module": "Sector",
+    "moduleCode": "GOV",
+    "moduleTitle": "Government and public sector",
+    "sector": "GOV",
+    "text": "Is AI used in public services (eligibility, grievance triage, surveillance, facial recognition)?",
+    "type": "yesno",
+    "options": [],
+    "help": "Module GOV: Government and public sector.",
+    "evidenceHint": "Link policy, procedure, or system screenshot.",
+    "showIf": {
+      "sectorSelected": "GOV"
+    },
+    "maps": {
+      "iso27001": [],
+      "iso42001": [
+        "A.5.4",
+        "A.5.5",
+        "A.9.4"
+      ],
+      "clauses": []
+    },
+    "riskSignal": "Standard",
+    "regRefs": [
+      "IN_DPDP"
+    ]
+  }
+]

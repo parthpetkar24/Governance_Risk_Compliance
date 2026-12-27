@@ -1,0 +1,40 @@
+{
+  "code": "US_CCPA",
+  "jurisdiction": "United States (California CCPA/CPRA)",
+  "instrument": "California Consumer Privacy Act / CPRA (Stub Pack)",
+  "version": "stub-1.0",
+  "lastVerified": "2026-12-14",
+  "requiresLegalReview": true,
+  "effectiveDates": [
+    {
+      "id": "us_cpra_main",
+      "label": "CPRA Operative Baseline",
+      "date": "2023-01-01",
+      "notes": "Verify applicability thresholds and other US state privacy statutes with counsel."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "US-CCPA-01",
+      "category": "notice at collection and consumer rights",
+      "summary": "Provide notice at collection, honour opt-out/limit requests, and execute deletion/correction workflows.",
+      "effectiveDateId": "us_cpra_main",
+      "appliesWhen": {"jurisdictionSelected": "US_CCPA"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.31", "A.5.34", "A.8.10"], "iso42001": ["A.8.2"]},
+      "evidenceExpected": "Notice at collection, opt-out link, rights fulfilment log (P05, P07, P08).",
+      "penaltyNote": "Stub pack — requires legal review."
+    },
+    {
+      "id": "US-CCPA-02",
+      "category": "service provider contracts and reasonable security",
+      "summary": "Bind service providers/contractors via restricted-use agreements and maintain reasonable security safeguards.",
+      "effectiveDateId": "us_cpra_main",
+      "appliesWhen": {"jurisdictionSelected": "US_CCPA"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.19", "A.5.20", "A.5.34", "A.8.24"], "iso42001": []},
+      "evidenceExpected": "Service provider addenda, security controls baseline (C23, C24).",
+      "penaltyNote": "Stub pack — requires legal review."
+    }
+  ]
+}

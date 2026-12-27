@@ -1,0 +1,29 @@
+{
+  "code": "AE_PDPL",
+  "jurisdiction": "United Arab Emirates",
+  "instrument": "Federal Decree-Law No. 45/2021 on Personal Data Protection (Stub Pack)",
+  "version": "stub-1.0",
+  "lastVerified": "2026-12-14",
+  "requiresLegalReview": true,
+  "effectiveDates": [
+    {
+      "id": "ae_pdpl_main",
+      "label": "UAE PDPL Commencement Baseline",
+      "date": "2022-01-02",
+      "notes": "Verify executive regulations and free-zone (DIFC/ADGM) applicability with UAE counsel."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "AE-PDPL-01",
+      "category": "lawful processing, rights and transfers",
+      "summary": "Obtain consent or document lawful basis, support data subject rights, and apply controls for cross-border transfers.",
+      "effectiveDateId": "ae_pdpl_main",
+      "appliesWhen": {"jurisdictionSelected": "AE_PDPL"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.14", "A.5.31", "A.5.34"], "iso42001": []},
+      "evidenceExpected": "Consent records, DSAR procedures, transfer register (P05, P07, P11).",
+      "penaltyNote": "Stub pack — requires legal review."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "code": "EU_GDPR",
+  "jurisdiction": "European Union (GDPR)",
+  "instrument": "General Data Protection Regulation (EU) 2016/679 (Stub Pack)",
+  "version": "stub-1.0",
+  "lastVerified": "2026-12-14",
+  "requiresLegalReview": true,
+  "effectiveDates": [
+    {
+      "id": "gdpr_main",
+      "label": "GDPR Application Date",
+      "date": "2018-05-25",
+      "notes": "In force across EEA."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "EU-GDPR-01",
+      "category": "notice and lawful basis",
+      "summary": "Establish lawful basis for processing and provide transparent privacy notices to data subjects.",
+      "effectiveDateId": "gdpr_main",
+      "appliesWhen": {"jurisdictionSelected": "EU_GDPR"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.31", "A.5.34"], "iso42001": ["A.8.2"]},
+      "evidenceExpected": "Records of processing activities (ROPA) and privacy notices (P13, P14).",
+      "penaltyNote": "Requires legal review for exact statutory citations and Member State derogations."
+    },
+    {
+      "id": "EU-GDPR-02",
+      "category": "security safeguards and breach notification",
+      "summary": "Maintain appropriate technical and organizational security measures and notify supervisory authorities within prescribed timelines of personal data breaches.",
+      "effectiveDateId": "gdpr_main",
+      "appliesWhen": {"jurisdictionSelected": "EU_GDPR"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.24", "A.5.26", "A.5.34", "A.8.24"], "iso42001": []},
+      "evidenceExpected": "Breach register, encryption policy, DPIA records (C21, C23, P09).",
+      "penaltyNote": "Requires legal review before operational reliance."
+    },
+    {
+      "id": "EU-GDPR-03",
+      "category": "international transfers and processors",
+      "summary": "Govern cross-border transfers outside the EEA and bind processors with written data processing agreements.",
+      "effectiveDateId": "gdpr_main",
+      "appliesWhen": {"jurisdictionSelected": "EU_GDPR"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.14", "A.5.19", "A.5.20", "A.5.34"], "iso42001": ["A.10.2"]},
+      "evidenceExpected": "DPA templates, transfer impact assessments (C24, P11).",
+      "penaltyNote": "Requires legal review."
+    }
+  ]
+}

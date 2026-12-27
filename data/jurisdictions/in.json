@@ -1,0 +1,218 @@
+{
+  "code": "IN",
+  "jurisdiction": "India",
+  "instrument": "DPDP Act 2023, DPDP Rules 2025 (G.S.R. 846(E)), IT Act 2000 & CERT-In Directions 2022",
+  "version": "2025-11-13",
+  "lastVerified": "2026-12-14",
+  "requiresLegalReview": false,
+  "effectiveDates": [
+    {
+      "id": "dpdp_phase_1",
+      "label": "DPDP Rules 2025 Phase 1 (Board establishment & definitions: Rules 1, 2, 17–21)",
+      "date": "2025-11-13",
+      "notes": "Immediate effect upon Gazette notification G.S.R. 846(E) on 13 November 2025."
+    },
+    {
+      "id": "dpdp_phase_2",
+      "label": "DPDP Rules 2025 Phase 2 (Consent Manager framework: Rule 4; Act S.6(9))",
+      "date": "2026-11-13",
+      "notes": "Commences 1 year from notification (13 November 2026)."
+    },
+    {
+      "id": "dpdp_phase_3",
+      "label": "DPDP Rules 2025 Phase 3 (Core Data Fiduciary obligations: Rules 3, 5–16, 22–23)",
+      "date": "2027-05-13",
+      "notes": "Commences 18 months from notification (13 May 2027). IT Act S.43A / SPDI Rules 2011 continue until then."
+    },
+    {
+      "id": "spdi_2011",
+      "label": "IT Act 2000 S.43A / SPDI Rules 2011 (Interim security & privacy regime)",
+      "date": "2011-04-11",
+      "notes": "Continues in force until substantive DPDP Rules 2025 commence on 13 May 2027."
+    },
+    {
+      "id": "certin_2022",
+      "label": "CERT-In Cyber Security Directions (IT Act S.70B)",
+      "date": "2022-06-27",
+      "notes": "6-hour cyber incident reporting and 180-day log retention + NTP sync requirements."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "IN-DPDP-01",
+      "category": "notice",
+      "summary": "Provide standalone, itemized privacy notice in clear language detailing personal data collected, processing purposes, and withdrawal/grievance channels.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.5; DPDP Rules 2025 Rule 3",
+      "mappedControls": {"iso27001": ["A.5.34", "A.5.31"], "iso42001": ["A.8.2", "A.8.3"]},
+      "evidenceExpected": "Published privacy notice, multilingual translations, consent UI screenshots (P05).",
+      "penaltyNote": "Up to INR 50 crore for general non-compliance; review with legal counsel."
+    },
+    {
+      "id": "IN-DPDP-02",
+      "category": "consent",
+      "summary": "Obtain free, specific, informed, unconditional and unambiguous consent via affirmative action, with equally easy withdrawal and Consent Manager interoperability.",
+      "effectiveDateId": "dpdp_phase_2",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.6; DPDP Rules 2025 Rule 4",
+      "mappedControls": {"iso27001": ["A.5.34"], "iso42001": ["A.7.2"]},
+      "evidenceExpected": "Consent logs, withdrawal workflow, Consent Manager integration plan (P05).",
+      "penaltyNote": "Failure to obtain valid consent or honour withdrawal exposes organization to DPBI penalties."
+    },
+    {
+      "id": "IN-DPDP-03",
+      "category": "legitimate uses",
+      "summary": "Document legal basis where processing relies on specified legitimate uses (e.g., voluntary provision, employment, legal compliance, medical emergencies) without consent.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.7",
+      "mappedControls": {"iso27001": ["A.5.31", "A.5.34"], "iso42001": ["A.7.2"]},
+      "evidenceExpected": "Records of processing activities mapping legitimate use grounds (P14, P03).",
+      "penaltyNote": "Misclassification of consent-required processing as legitimate use invalidates processing."
+    },
+    {
+      "id": "IN-DPDP-04",
+      "category": "children and verifiable parental consent",
+      "summary": "Obtain verifiable parental/lawful guardian consent before processing personal data of children under 18, and refrain from tracking, behavioural monitoring or targeted advertising.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"anyAnswerTrue": ["P06"], "orCategoryIncludes": {"P03": "children"}},
+      "citation": "DPDP Act 2023 S.9",
+      "mappedControls": {"iso27001": ["A.5.34"], "iso42001": ["A.5.4", "A.9.4"]},
+      "evidenceExpected": "Age-gating records, verifiable parental consent workflow, ad-tech restriction checks (P06).",
+      "penaltyNote": "Statutory penalty up to INR 200 crore under the DPDP Act Schedule."
+    },
+    {
+      "id": "IN-DPDP-05",
+      "category": "data principal rights",
+      "summary": "Enable Data Principals to request summary of personal data, correction, completion, updating, erasure, and nomination of another individual.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.11, S.12, S.14",
+      "mappedControls": {"iso27001": ["A.5.31", "A.5.34", "A.8.10"], "iso42001": ["A.8.5"]},
+      "evidenceExpected": "DSAR/rights request SOP, SLA tracking log, erasure verification records (P07).",
+      "penaltyNote": "Up to INR 50 crore for breach of rights/duties."
+    },
+    {
+      "id": "IN-DPDP-06",
+      "category": "grievance redressal",
+      "summary": "Publish grievance redressal officer contact details and resolve Data Principal complaints within prescribed timelines before escalation to DPBI.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.8(10), S.13",
+      "mappedControls": {"iso27001": ["A.5.31", "A.5.34"], "iso42001": ["A.3.3", "A.8.5"]},
+      "evidenceExpected": "Published Grievance Officer contact, complaint register, response SLA records (P07).",
+      "penaltyNote": "Mandatory prerequisite before Data Principal complaint to DPBI."
+    },
+    {
+      "id": "IN-DPDP-07",
+      "category": "security safeguards",
+      "summary": "Implement reasonable security safeguards (encryption, masking/tokenization, access controls, log visibility, backups/continuity) to prevent personal data breaches.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.8(5); DPDP Rules 2025 Rule 6; IT Act S.43A (interim)",
+      "mappedControls": {"iso27001": ["A.5.15", "A.5.34", "A.8.11", "A.8.13", "A.8.15", "A.8.24"], "iso42001": []},
+      "evidenceExpected": "Encryption standards, access review logs, backup restore tests, SPDI reasonable security policy (C10, C18, C23).",
+      "penaltyNote": "Up to INR 250 crore under the DPDP Act Schedule for failure to maintain reasonable security safeguards."
+    },
+    {
+      "id": "IN-DPDP-08",
+      "category": "breach intimation",
+      "summary": "Notify the Data Protection Board of India (without delay / detailed report within 72 hours) and affected Data Principals of any personal data breach.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.8(6); DPDP Rules 2025 Rule 7",
+      "mappedControls": {"iso27001": ["A.5.24", "A.5.25", "A.5.26", "A.5.5"], "iso42001": ["A.8.3", "A.8.4"]},
+      "evidenceExpected": "Breach response playbook, DPBI notification templates, incident drill logs (C21, P09).",
+      "penaltyNote": "Up to INR 200 crore under the DPDP Act Schedule for failure to notify breaches."
+    },
+    {
+      "id": "IN-DPDP-09",
+      "category": "retention and erasure",
+      "summary": "Erase personal data once specified purpose is no longer served and maintain processing/access logs for at least one year as prescribed.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.8(7); DPDP Rules 2025 Rule 8",
+      "mappedControls": {"iso27001": ["A.5.33", "A.8.10", "A.8.15"], "iso42001": ["A.7.5"]},
+      "evidenceExpected": "Data retention schedule, automated purge jobs, 1-year log retention configuration (P08, C20, C28).",
+      "penaltyNote": "Excessive retention violates storage limitation obligations."
+    },
+    {
+      "id": "IN-DPDP-10",
+      "category": "significant data fiduciary duties",
+      "summary": "If notified as a Significant Data Fiduciary (SDF), appoint India-based DPO, run periodic Data Protection Impact Assessments, independent audits, and algorithmic due diligence.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.10; DPDP Rules 2025 Rule 13",
+      "mappedControls": {"iso27001": ["A.5.34", "A.5.35", "A.5.36"], "iso42001": ["A.5.2", "A.5.3", "A.6.2.4"]},
+      "evidenceExpected": "SDF applicability assessment, DPO appointment, DPIA reports, independent audit report (P10).",
+      "penaltyNote": "Up to INR 150 crore under the DPDP Act Schedule for SDF non-compliance."
+    },
+    {
+      "id": "IN-DPDP-11",
+      "category": "cross-border transfer",
+      "summary": "Track personal data transfers outside India and ensure compliance with any Central Government restriction/blacklist notifications.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.16",
+      "mappedControls": {"iso27001": ["A.5.14", "A.5.23", "A.5.34"], "iso42001": ["A.7.3"]},
+      "evidenceExpected": "Cross-border data transfer register, cloud region inventory, vendor transfer clauses (P11, SAAS02).",
+      "penaltyNote": "Sectoral localization rules (e.g. RBI payment data) remain stricter and continue to apply."
+    },
+    {
+      "id": "IN-DPDP-12",
+      "category": "processor contracts",
+      "summary": "Engage Data Processors only under valid contracts binding them to security safeguards, purpose limits, and erasure/breach duties.",
+      "effectiveDateId": "dpdp_phase_3",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "DPDP Act 2023 S.8(2)",
+      "mappedControls": {"iso27001": ["A.5.19", "A.5.20", "A.5.21", "A.5.22"], "iso42001": ["A.10.2", "A.10.3"]},
+      "evidenceExpected": "Data Processing Agreements (DPAs), vendor inventory, processor security clauses (C24, P04).",
+      "penaltyNote": "Data Fiduciary remains accountable for processor non-compliance."
+    },
+    {
+      "id": "IN-CERTIN-01",
+      "category": "breach intimation",
+      "summary": "Report specified cyber incidents to CERT-In within 6 hours of noticing or being brought to notice, retain ICT logs in India for 180 days, and synchronize system clocks with NTP/NPL.",
+      "effectiveDateId": "certin_2022",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "IT Act 2000 S.70B; CERT-In Directions of 28 April 2022",
+      "mappedControls": {"iso27001": ["A.5.5", "A.5.24", "A.5.26", "A.8.15", "A.8.17"], "iso42001": ["A.8.3"]},
+      "evidenceExpected": "CERT-In 6-hour escalation SOP, 180-day log retention proof, NTP sync configuration (C20, C21, P09).",
+      "penaltyNote": "Non-compliance carries statutory penalties under IT Act S.70B(7)."
+    },
+    {
+      "id": "IN-SPDI-01",
+      "category": "security safeguards",
+      "summary": "Until 13 May 2027 DPDP commencement, maintain documented reasonable security practices and procedures (e.g. ISO/IEC 27001) for Sensitive Personal Data or Information.",
+      "effectiveDateId": "spdi_2011",
+      "appliesWhen": {"jurisdictionSelected": "IN"},
+      "citation": "IT Act 2000 S.43A; IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011",
+      "mappedControls": {"iso27001": ["A.5.1", "A.5.34", "A.5.35"], "iso42001": []},
+      "evidenceExpected": "Information security policy, annual audit record, published privacy policy (C04, C27).",
+      "penaltyNote": "Compensatory liability to affected persons under IT Act S.43A prior to DPDP repeal activation."
+    },
+    {
+      "id": "IN-FIN-01",
+      "category": "sector hook — financial services",
+      "summary": "Comply with RBI, SEBI, and IRDAI cyber security, data localization (payment system data in India), outsourcing governance, and incident reporting mandates.",
+      "effectiveDateId": "certin_2022",
+      "appliesWhen": {"sectorAny": ["FIN"], "orRegulatorAny": ["RBI", "SEBI", "IRDAI"]},
+      "citation": "IT Act 2000; RBI / SEBI / IRDAI Master Directions (verify applicable circular with counsel)",
+      "mappedControls": {"iso27001": ["A.5.19", "A.5.23", "A.5.31", "A.5.36", "A.8.15", "A.8.24"], "iso42001": ["A.5.4", "A.6.2.4"]},
+      "evidenceExpected": "Regulator audit reports, payment localization proof, outsourcing register (FIN02, FIN06, FIN10).",
+      "penaltyNote": "Subject to supervisory enforcement, monetary penalties, and business restrictions by financial regulators."
+    },
+    {
+      "id": "IN-HLT-01",
+      "category": "sector hook — healthcare",
+      "summary": "Protect sensitive health, genetic and clinical records under applicable healthcare standards, telemedicine practice rules, and ABDM/health data governance.",
+      "effectiveDateId": "spdi_2011",
+      "appliesWhen": {"sectorAny": ["HLT"], "orRegulatorAny": ["health authorities"]},
+      "citation": "SPDI Rules 2011; Telemedicine Practice Guidelines (verify clinical establishment rules with counsel)",
+      "mappedControls": {"iso27001": ["A.5.12", "A.5.31", "A.5.34", "A.8.3", "A.8.11"], "iso42001": ["A.5.4", "A.9.4"]},
+      "evidenceExpected": "Clinical data access controls, NABH/telemedicine compliance records, de-identification SOP (HLT03, HLT08, HLT10).",
+      "penaltyNote": "Regulatory and professional licensing sanctions alongside SPDI/DPDP exposure."
+    }
+  ]
+}

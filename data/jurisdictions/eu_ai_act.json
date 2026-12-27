@@ -1,0 +1,46 @@
+{
+  "code": "EU_AI_ACT",
+  "jurisdiction": "European Union (AI Act)",
+  "instrument": "Regulation (EU) 2024/1689 — Artificial Intelligence Act (Stub Pack)",
+  "version": "stub-1.0",
+  "lastVerified": "2026-12-14",
+  "requiresLegalReview": true,
+  "effectiveDates": [
+    {
+      "id": "eu_ai_prohibited",
+      "label": "Prohibited AI practices & AI literacy (Stub milestone — verify exact date)",
+      "date": "2025-02-02",
+      "notes": "Requires legal verification of phased applicability."
+    },
+    {
+      "id": "eu_ai_general",
+      "label": "General EU AI Act application milestone (Stub milestone — verify exact date)",
+      "date": "2026-08-02",
+      "notes": "Requires legal verification for high-risk annex transition rules."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "EU-AI-01",
+      "category": "risk classification and prohibited practices",
+      "summary": "Classify AI systems by risk tier, screen out prohibited practices, and maintain AI literacy across staff.",
+      "effectiveDateId": "eu_ai_prohibited",
+      "appliesWhen": {"jurisdictionSelected": "EU_AI_ACT", "aiModuleActive": true},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.31"], "iso42001": ["A.4.6", "A.5.2", "A.5.4", "A.9.4"]},
+      "evidenceExpected": "AI system inventory and risk classification log (AI02, AI05, AI06).",
+      "penaltyNote": "Stub pack — requires legal review for exact article numbers and transition dates."
+    },
+    {
+      "id": "EU-AI-02",
+      "category": "transparency, human oversight and logging",
+      "summary": "Document technical design, dataset governance, human oversight, and event logging for high-risk or customer-facing AI.",
+      "effectiveDateId": "eu_ai_general",
+      "appliesWhen": {"jurisdictionSelected": "EU_AI_ACT", "aiModuleActive": true},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.8.15"], "iso42001": ["A.6.2.7", "A.6.2.8", "A.8.2", "A.9.3"]},
+      "evidenceExpected": "Model cards, oversight SOP, event log retention (AI09, AI10, AI11, AI15).",
+      "penaltyNote": "Stub pack — requires legal review."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "SG_PDPA",
+  "jurisdiction": "Singapore",
+  "instrument": "Personal Data Protection Act 2012 (Stub Pack)",
+  "version": "stub-1.0",
+  "lastVerified": "2026-12-14",
+  "requiresLegalReview": true,
+  "effectiveDates": [
+    {
+      "id": "sg_pdpa_main",
+      "label": "PDPA In-Force Baseline",
+      "date": "2014-07-02",
+      "notes": "Includes subsequent PDPA amendment obligations; verify exact effective dates with counsel."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "SG-PDPA-01",
+      "category": "consent, notification and DPO",
+      "summary": "Designate a Data Protection Officer, notify purposes, and obtain consent before collecting, using or disclosing personal data.",
+      "effectiveDateId": "sg_pdpa_main",
+      "appliesWhen": {"jurisdictionSelected": "SG_PDPA"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.2", "A.5.31", "A.5.34"], "iso42001": []},
+      "evidenceExpected": "Published DPO contact and consent records (P05, P10).",
+      "penaltyNote": "Stub pack — requires legal review."
+    },
+    {
+      "id": "SG-PDPA-02",
+      "category": "protection, retention and breach notification",
+      "summary": "Make reasonable security arrangements, cease retention when no longer needed, and assess/notify notifiable data breaches.",
+      "effectiveDateId": "sg_pdpa_main",
+      "appliesWhen": {"jurisdictionSelected": "SG_PDPA"},
+      "citation": "",
+      "mappedControls": {"iso27001": ["A.5.24", "A.5.33", "A.5.34", "A.8.10"], "iso42001": []},
+      "evidenceExpected": "Retention schedule and breach assessment playbook (P08, P09).",
+      "penaltyNote": "Stub pack — requires legal review."
+    }
+  ]
+}
